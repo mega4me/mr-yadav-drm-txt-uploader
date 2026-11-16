@@ -61,3 +61,17 @@ https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git
 ## Deploy To Render
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Tushar557845/ADVANCE-TXT-UPLOADER)
+
+
+---
+
+## WSL / Linux Setup
+
+1. Open Ubuntu/WSL terminal.
+2. Enter the project directory: `cd ~/mr-yadav-drm-txt-uploader-copy`.
+3. Activate your virtual environment: `source .venv/bin/activate` (use the actual environment path on your system).
+4. Configure `API_ID`, `API_HASH`, and `BOT_TOKEN` in `config.py`.
+5. Keep credentials private. Never commit `config.py` to GitHub.
+6. Check Flask syntax: `python -m py_compile app.py`.
+7. Start the Flask health server: `python app.py`.
+8. Check `http://127.0.0.1:5000/health` in your browser.
