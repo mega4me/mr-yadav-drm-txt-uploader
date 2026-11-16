@@ -1,5 +1,5 @@
 import os
 
-API_ID = os.environ.get("API_ID", "28947698") #Replace With your api id
-API_HASH = os.environ.get("API_HASH", "181af3baf73a37c24a429ca08e3f34f8") #Replace With your api hash
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "7631385856:AAGm7yh5iq69H_RilQUPovQpjqA20ijouBQ") #Replace With your bot token
+API_ID = os.environ.get("API_ID", "31576348") #Replace With your api id
+API_HASH = os.environ.get("API_HASH", "b036c1a134fcbf3f5b3cc2f9af2415ac") #Replace With your api hash
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9009013616:AAFU8NuCwHj3ObRt9hKkeYyRbFGdlBpOooM") #Replace With your bot token
