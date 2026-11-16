@@ -1,6 +1,5 @@
-# Use a Python 3.9.6 Alpine base image
-FROM python:3.9.6-alpine3.14
-
+# Use a Python 3.11 Alpine base image
+FROM python:3.11-alpine
 # Set the working directory
 WORKDIR /app
 
