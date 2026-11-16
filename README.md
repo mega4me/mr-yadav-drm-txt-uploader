@@ -68,7 +68,7 @@ https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git
 ## WSL / Linux Setup
 
 1. Open Ubuntu/WSL terminal.
-2. Enter the project directory: `cd ~/mr-yadav-drm-txt-uploader-copy`.
+2. Enter the project directory: `cd ~/mr-yadav-drm-txt-uploader`.
 3. Activate your virtual environment: `source .venv/bin/activate` (use the actual environment path on your system).
 4. Configure `API_ID`, `API_HASH`, and `BOT_TOKEN` in `config.py`.
 5. Keep credentials private. Never commit `config.py` to GitHub.
