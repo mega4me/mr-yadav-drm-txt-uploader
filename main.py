@@ -140,10 +140,10 @@ image_urls = [
 random_image_url = random.choice(image_urls) 
 # Caption for the image
 caption = (
-        "**ʜᴇʟʟᴏ👋**\n\n"
-        "➠ **ɪ ᴀᴍ ᴛxᴛ ᴛᴏ ᴠɪᴅᴇᴏ ᴜᴘʟᴏᴀᴅᴇʀ ʙᴏᴛ.**\n"
-        "➠ **ғᴏʀ ᴜsᴇ ᴍᴇ sᴇɴᴅ /tushar.\n"
-        "➠ **ғᴏʀ ɢᴜɪᴅᴇ sᴇɴᴅ /help."
+    "**ʜᴇʟʟᴏ 👋**\n\n"
+    "➠ **ɪ ᴀᴍ ᴛxᴛ ᴛᴏ ᴠɪᴅᴇᴏ ᴜᴘʟᴏᴀᴅᴇʀ ʙᴏᴛ.**\n"
+    "➠ **ғᴏʀ ᴜsᴇ ᴍᴇ sᴇɴᴅ /RAJESHRAO.**\n"
+    "➠ **ғᴏʀ ɢᴜɪᴅᴇ sᴇɴᴅ /help.**"
 )
     
 # Start command handler
