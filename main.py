@@ -43,7 +43,7 @@ token_cp ='eyJjb3Vyc2VJZCI6IjQ1NjY4NyIsInR1dG9ySWQiOm51bGwsIm9yZ0lkIjo0ODA2MTksI
 cookies_file_path = os.getenv("cookies_file_path", "youtube_cookies.txt")
 
 async def show_random_emojis(message):
-    emojis = ['😎', '⚡️', '🎉', '🍾', '❤️‍🔥', '🕊️']
+    emojis = ['😎', '⚡️']
     emoji_message = await message.reply_text(' '.join(random.choices(emojis, k=1)))
     return emoji_message
     
