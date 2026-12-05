@@ -142,7 +142,7 @@ random_image_url = random.choice(image_urls)
 caption = (
     "**ʜᴇʟʟᴏ 👋**\n\n"
     "➠ **ɪ ᴀᴍ ᴛxᴛ ᴛᴏ ᴠɪᴅᴇᴏ ᴜᴘʟᴏᴀᴅᴇʀ ʙᴏᴛ.**\n"
-    "➠ **ғᴏʀ ᴜsᴇ ᴍᴇ sᴇɴᴅ /RAJESHRAO.**\n"
+    "➠ **ғᴏʀ ᴜsᴇ ᴍᴇ sᴇɴᴅ /Djknox.**\n"
     "➠ **ғᴏʀ ɢᴜɪᴅᴇ sᴇɴᴅ /help.**"
 )
     
@@ -291,9 +291,9 @@ async def upload(bot: Client, m: Message):
     raw_text3 = input3.text
     await input3.delete(True)
     # Default credit message with link
-    credit = "️𝗥𝗮𝗷𝗲𝘀𝗵 𝗥𝗮𝗼"
+    credit = "️Djknox"
     if raw_text3 == '1':
-        CR = '𝗥𝗮𝗷𝗲𝘀𝗵 𝗥𝗮𝗼'
+        CR = 'Djknox'
     elif raw_text3:
         try:
             text, link = raw_text3.split(',')
