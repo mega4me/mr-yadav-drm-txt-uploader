@@ -12,15 +12,15 @@
     "stack": "container",
     "env": {
         "API_ID": {
-            "description": "31576348",
+            "description": "22412530",
             "required": true
         },
         "API_HASH": {
-            "description": " b036c1a134fcbf3f5b3cc2f9af2415ac",
+            "description": "4c497c7587a1470cc4fcda9fe45655e7",
             "required": true
         },
         "BOT_TOKEN": {
-            "description": "9009013616:AAFU8NuCwHj3ObRt9hKkeYyRbFGdlBpOooM",
+            "description": "9227194722:AAH8zoxSZG6iD-xl0HzM7yzYyLkh3ZpBSXg",
             "required": true
         }
     },
