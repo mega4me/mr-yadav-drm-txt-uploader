@@ -48,12 +48,12 @@ async def show_random_emojis(message):
     return emoji_message
     
 # Define the owner's user ID
-OWNER_ID = 5999785669  # Replace with the actual owner's user ID
+OWNER_ID = 7716191999  # Replace with the actual owner's user ID
 
 # List of sudo users (initially empty or pre-populated)
-SUDO_USERS = [5999785669]
+SUDO_USERS = [7716191999]
 
-AUTH_CHANNEL = -1003958253583
+AUTH_CHANNEL = -1005915931909
 
 # Function to check if a user is authorized
 def is_authorized(user_id: int) -> bool:
